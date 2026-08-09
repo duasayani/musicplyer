@@ -3,21 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Music Player</title>
+    <title>Music Player UI</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Ink:wght@100..900&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <div class="music-card">
-        <img class="profile-pic" src="./assets/haseen.jpg" alt="Song Cover">
-        
-        <div class="song-name">Haseen</div>
-        
-        <div class="singer-name">Talwinder</div>
-        
-        <audio controls>
-            <source src="./assets/Haseen - Talwiinder.mp3" type="audio/mpeg">
-        </audio>
+    <div class="container">
+        <div class="promo-section">
+            <h1 class="main-title">Music Player</h1>
+            
+            <p class="subtitle">Using HTML & CSS</p>
+        </div>
+
+        <div class="player-card">
+            
+            <div class="album-art">
+                <img src="./assets/haseen.jpg" alt="Album Cover">
+            </div>
+
+            <div class="song-details">
+                <h2 class="song-title">Haseen</h2>
+                <p class="artist-name">Talwinder</p>
+            </div>
+
+            <audio id="main-audio" src="./assets/Haseen - Talwiinder.mp3" controls></audio>
+
+            
+
+            
+            
+        </div>
     </div>
 
 </body>
